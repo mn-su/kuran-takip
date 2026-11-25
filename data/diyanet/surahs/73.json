@@ -9,102 +9,102 @@
   "verses": [
     {
       "id": 1,
-      "text": "",
+      "text": "يَٓا اَيُّهَا الْمُزَّمِّلُۙ",
       "translation": "Ey örtüsüne bürünen!"
     },
     {
       "id": 2,
-      "text": "",
+      "text": "قُمِ الَّيْلَ اِلَّا قَلٖيلًاۙ",
       "translation": "Geceleyin -birazı dışında- namaza kalk! Gecenin yarısında bu vakti biraz öne veya biraz ileri de alabilirsin. Kur’an’ı tane tane, hakkını vererek oku."
     },
     {
       "id": 3,
-      "text": "",
+      "text": "نِصْفَهُٓ اَوِانْقُصْ مِنْهُ قَلٖيلًاۙ",
       "translation": "Geceleyin -birazı dışında- namaza kalk! Gecenin yarısında bu vakti biraz öne veya biraz ileri de alabilirsin. Kur’an’ı tane tane, hakkını vererek oku."
     },
     {
       "id": 4,
-      "text": "",
+      "text": "اَوْ زِدْ عَلَيْهِ وَرَتِّلِ الْقُرْاٰنَ تَرْتٖيلًاۜ",
       "translation": "Geceleyin -birazı dışında- namaza kalk! Gecenin yarısında bu vakti biraz öne veya biraz ileri de alabilirsin. Kur’an’ı tane tane, hakkını vererek oku."
     },
     {
       "id": 5,
-      "text": "",
+      "text": "اِنَّا سَنُلْقٖى عَلَيْكَ قَوْلًا ثَقٖيلًاۜ",
       "translation": "Doğrusu biz sana, taşınması zor bir söz vahyedeceğiz."
     },
     {
       "id": 6,
-      "text": "",
+      "text": "اِنَّ نَاشِئَةَ الَّيْلِ هِىَ اَشَدُّ وَطْـًٔا وَاَقْوَمُ قٖيلًاۜ",
       "translation": "Şüphesiz gece vakti etki ve uyum yönünden daha uygun ve sözün zihne yerleşmesi bakımından daha elverişlidir."
     },
     {
       "id": 7,
-      "text": "",
+      "text": "اِنَّ لَكَ فِى النَّهَارِ سَبْحًا طَوٖيلًاۜ",
       "translation": "Gündüz vakti ise senin için yoğun bir koşuşturma durumu vardır."
     },
     {
       "id": 8,
-      "text": "",
+      "text": "وَاذْكُرِ اسْمَ رَبِّكَ وَتَبَتَّلْ اِلَيْهِ تَبْتٖيلًاۜ",
       "translation": "Rabbinin adını an, bütün varlığınla ona yönel."
     },
     {
       "id": 9,
-      "text": "",
+      "text": "رَبُّ الْمَشْرِقِ وَالْمَغْرِبِ لَٓا اِلٰهَ اِلَّا هُوَ فَاتَّخِذْهُ وَكٖيلًا",
       "translation": "Doğunun da batının da rabbi O’dur. O’ndan başka tanrı yoktur. Öyleyse yalnız O’na güvenip sığın."
     },
     {
       "id": 10,
-      "text": "",
+      "text": "وَاصْبِرْ عَلٰى مَا يَقُولُونَ وَاهْجُرْهُمْ هَجْرًا جَمٖيلًا",
       "translation": "Onların söylediklerine katlan ve uygun bir şekilde onlardan uzaklaş."
     },
     {
       "id": 11,
-      "text": "",
+      "text": "وَذَرْنٖى وَالْمُكَذِّبٖينَ اُو۬لِى النَّعْمَةِ وَمَهِّلْهُمْ قَلٖيلًا",
       "translation": "Nimet içinde yüzen o yalanlayıcıları bana bırak ve onlara biraz süre tanı."
     },
     {
       "id": 12,
-      "text": "",
+      "text": "اِنَّ لَدَيْنَٓا اَنْكَالًا وَجَحٖيمًاۙ",
       "translation": "Kuşkusuz katımızda (onlar için) prangalar, yakıcı bir ateş, boğazdan geçmez bir yiyecek, elem verici bir azap vardır."
     },
     {
       "id": 13,
-      "text": "",
+      "text": "وَطَعَامًا ذَا غُصَّةٍ وَعَذَابًا اَلٖيمًا",
       "translation": "Kuşkusuz katımızda (onlar için) prangalar, yakıcı bir ateş, boğazdan geçmez bir yiyecek, elem verici bir azap vardır."
     },
     {
       "id": 14,
-      "text": "",
+      "text": "يَوْمَ تَرْجُفُ الْاَرْضُ وَالْجِبَالُ وَكَانَتِ الْجِبَالُ كَثٖيبًا مَهٖيلًا",
       "translation": "O gün yeryüzü ve dağlar sarsılır; dağlar savrulan kum yığınları halini alır."
     },
     {
       "id": 15,
-      "text": "",
+      "text": "اِنَّٓا اَرْسَلْنَٓا اِلَيْكُمْ رَسُولًا شَاهِدًا عَلَيْكُمْ كَمَٓا اَرْسَلْنَٓا اِلٰى فِرْعَوْنَ رَسُولًاۜ",
       "translation": "Doğrusu Firavun’a bir elçi gönderdiğimiz gibi size de hakkınızda tanık olacak bir peygamber gönderdik."
     },
     {
       "id": 16,
-      "text": "",
+      "text": "فَعَصٰى فِرْعَوْنُ الرَّسُولَ فَاَخَذْنَاهُ اَخْذًا وَبٖيلًا",
       "translation": "Firavun o peygambere karşı çıkmış, biz de onu ağır bir şekilde cezalandırmıştık."
     },
     {
       "id": 17,
-      "text": "",
+      "text": "فَكَيْفَ تَتَّقُونَ اِنْ كَفَرْتُمْ يَوْمًا يَجْعَلُ الْوِلْدَانَ شٖيبًاۗ",
       "translation": "Siz de inkarda direnirseniz çocukları ihtiyarlatan o günden kendinizi nasıl ­koruyacaksınız?"
     },
     {
       "id": 18,
-      "text": "",
+      "text": "اَلسَّمَٓاءُ مُنْفَطِرٌ بِهٖۜ كَانَ وَعْدُهُ مَفْعُولًا",
       "translation": "O gün gökler paramparça olacak, Allah’ın vaadi mutlaka yerine gelecektir."
     },
     {
       "id": 19,
-      "text": "",
+      "text": "اِنَّ هٰذِهٖ تَذْكِرَةٌۚ فَمَنْ شَٓاءَ اتَّخَذَ اِلٰى رَبِّهٖ سَبٖيلًا۟",
       "translation": "Şüphesiz bunlar bir öğüttür; artık dileyen rabbine ulaştıracak bir yol tutar."
     },
     {
       "id": 20,
-      "text": "",
+      "text": "اِنَّ رَبَّكَ يَعْلَمُ اَنَّكَ تَقُومُ اَدْنٰى مِنْ ثُلُثَىِ الَّيْلِ وَنِصْفَهُ وَثُلُثَهُ وَطَٓائِفَةٌ مِنَ الَّذٖينَ مَعَكَۜ وَاللّٰهُ يُقَدِّرُ الَّيْلَ وَالنَّهَارَۜ عَلِمَ اَنْ لَنْ تُحْصُوهُ فَتَابَ عَلَيْكُمْ فَاقْرَؤُ۫ا مَا تَيَسَّرَ مِنَ الْقُرْاٰنِۜ عَلِمَ اَنْ سَيَكُونُ مِنْكُمْ مَرْضٰىۙ وَاٰخَرُونَ يَضْرِبُونَ فِى الْاَرْضِ يَبْتَغُونَ مِنْ فَضْلِ اللّٰهِۙ وَاٰخَرُونَ يُقَاتِلُونَ فٖى سَبٖيلِ اللّٰهِؗ فَاقْرَؤُ۫ا مَا تَيَسَّرَ مِنْهُۙ وَاَقٖيمُوا الصَّلٰوةَ وَاٰتُوا الزَّكٰوةَ وَاَقْرِضُوا اللّٰهَ قَرْضًا حَسَنًاۜ وَمَا تُقَدِّمُوا لِاَنْفُسِكُمْ مِنْ خَيْرٍ تَجِدُوهُ عِنْدَ اللّٰهِ هُوَ خَيْرًا وَاَعْظَمَ اَجْرًاۜ وَاسْتَغْفِرُوا اللّٰهَۜ اِنَّ اللّٰهَ غَفُورٌ رَحٖيمٌ",
       "translation": "Senin, gecenin üçte ikisine yakın kısmını, yarısını, üçte birini ibadetle geçirdiğini ve beraberinde bulunanlardan bir grubun da (böyle yaptığını) rabbin elbette bilir. Gece ve gündüzü belirleyen ancak Allah’tır. O, sizin (istenen) vakti tesbit edemeyeceğinizi bilmektedir. Bu yüzden de sizi bağışlamıştır. Artık Kur’an’dan kolayınıza geleni okuyun. Allah bilmektedir ki içinizde hastalar bulunacak, bir kısmınız Allah’ın lutfundan rızık aramak üzere yeryüzünde yol tepecek, diğerleri de Allah yolunda çarpışacaktır. O halde Kur’an’dan kolayınıza geleni okuyun. Namazı kılın, zekatı ödeyin, Allah’a güzel bir borç verin. Kendiniz için önceden ne iyilik hazırlarsanız Allah katında onu bulursunuz; işte bu daha iyidir ve mükafatı daha büyüktür. Allah’tan bağışlanmayı dileyin, şüphesiz Allah çok bağışlayıcı çok esirgeyicidir."
     }
   ]

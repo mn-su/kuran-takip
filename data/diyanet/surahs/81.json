@@ -9,147 +9,147 @@
   "verses": [
     {
       "id": 1,
-      "text": "",
+      "text": "اِذَا الشَّمْسُ كُوِّرَتْۙۖ",
       "translation": "Güneş dürülüp karardığında;"
     },
     {
       "id": 2,
-      "text": "",
+      "text": "وَاِذَا النُّجُومُ انْكَدَرَتْۙۖ",
       "translation": "Yıldızlar dökülüp söndüğünde;"
     },
     {
       "id": 3,
-      "text": "",
+      "text": "وَاِذَا الْجِبَالُ سُيِّرَتْۙۖ",
       "translation": "Dağlar sökülüp yürütüldüğünde;"
     },
     {
       "id": 4,
-      "text": "",
+      "text": "وَاِذَا الْعِشَارُ عُطِّلَتْۙۖ",
       "translation": "Doğuracak develer başı boş bırakıldığında;"
     },
     {
       "id": 5,
-      "text": "",
+      "text": "وَاِذَا الْوُحُوشُ حُشِرَتْۙۖ",
       "translation": "Yabani hayvanlar toplanıp bir araya getirildiğinde;"
     },
     {
       "id": 6,
-      "text": "",
+      "text": "وَاِذَا الْبِحَارُ سُجِّرَتْۙۖ",
       "translation": "Denizler kaynatıldığında;"
     },
     {
       "id": 7,
-      "text": "",
+      "text": "وَاِذَا النُّفُوسُ زُوِّجَتْۙۖ",
       "translation": "İnsanlar (amelleriyle) eşleştirilip (buna göre) şekillendirildiğinde;"
     },
     {
       "id": 8,
-      "text": "",
+      "text": "وَاِذَا الْمَوْءُ۫دَةُ سُئِلَتْۙ",
       "translation": "Diri diri gömülen kıza hangi suçundan dolayı öldürüldüğü sorulduğunda;"
     },
     {
       "id": 9,
-      "text": "",
+      "text": "بِاَىِّ ذَنْبٍ قُتِلَتْۚ",
       "translation": "Diri diri gömülen kıza hangi suçundan dolayı öldürüldüğü sorulduğunda;"
     },
     {
       "id": 10,
-      "text": "",
+      "text": "وَاِذَا الصُّحُفُ نُشِرَتْۙۖ",
       "translation": "Defterler ortaya serildiğinde;"
     },
     {
       "id": 11,
-      "text": "",
+      "text": "وَاِذَا السَّمَٓاءُ كُشِطَتْۙۖ",
       "translation": "Gökyüzü sıyrılıp açıldığında;"
     },
     {
       "id": 12,
-      "text": "",
+      "text": "وَاِذَا الْجَحٖيمُ سُعِّرَتْۙۖ",
       "translation": "Cehennem ateşi harlatıldığında;"
     },
     {
       "id": 13,
-      "text": "",
+      "text": "وَاِذَا الْجَنَّةُ اُزْلِفَتْۙۖ",
       "translation": "Cennet yaklaştırıldığında;"
     },
     {
       "id": 14,
-      "text": "",
+      "text": "عَلِمَتْ نَفْسٌ مَٓا اَحْضَرَتْۜ",
       "translation": "Kişi neler yaptığını öğrenmiş olacaktır."
     },
     {
       "id": 15,
-      "text": "",
+      "text": "فَلَٓا اُقْسِمُ بِالْخُنَّسِۙ",
       "translation": "Hayır hayır! Yörüngelerinde akıp giderek doğan ve batan yıldızlara andolsun!"
     },
     {
       "id": 16,
-      "text": "",
+      "text": "اَلْجَوَارِ الْكُنَّسِۙ",
       "translation": "Hayır! Hayır! Yörüngelerinde akıp giderek doğan ve batan yıldızlara andolsun!"
     },
     {
       "id": 17,
-      "text": "",
+      "text": "وَالَّيْلِ اِذَا عَسْعَسَۙ",
       "translation": "Kararmakta olan geceye andolsun!"
     },
     {
       "id": 18,
-      "text": "",
+      "text": "وَالصُّبْحِ اِذَا تَنَفَّسَۙ",
       "translation": "Ağarmakta olan sabaha andolsun ki,"
     },
     {
       "id": 19,
-      "text": "",
+      "text": "اِنَّهُ لَقَوْلُ رَسُولٍ كَرٖيمٍۙ",
       "translation": "O Kur’an gerçekten değerli, güçlü ve arşın sahibi katında itibarlı bir elçinin sözüdür."
     },
     {
       "id": 20,
-      "text": "",
+      "text": "ذٖى قُوَّةٍ عِنْدَ ذِى الْعَرْشِ مَكٖينٍۙ",
       "translation": "O Kur’an gerçekten değerli, güçlü ve arşın sahibi katında itibarlı, bir elçinin sözüdür."
     },
     {
       "id": 21,
-      "text": "",
+      "text": "مُطَاعٍ ثَمَّ اَمٖينٍۜ",
       "translation": "(Elçi) orada saygın ve güvenilirdir."
     },
     {
       "id": 22,
-      "text": "",
+      "text": "وَمَا صَاحِبُكُمْ بِمَجْنُونٍۚ",
       "translation": "Bu kadar beraber yaşadığınız kişi kesinlikle mecnun değildir."
     },
     {
       "id": 23,
-      "text": "",
+      "text": "وَلَقَدْ رَاٰهُ بِالْاُفُقِ الْمُبٖينِۚ",
       "translation": "Andolsun ki onu (vahiy meleğini) apaçık ufukta görmüştür."
     },
     {
       "id": 24,
-      "text": "",
+      "text": "وَمَا هُوَ عَلَى الْغَيْبِ بِضَنٖينٍۚ",
       "translation": "O, gayba ait bilgileri sizden esirgemez."
     },
     {
       "id": 25,
-      "text": "",
+      "text": "وَمَا هُوَ بِقَوْلِ شَيْطَانٍ رَجٖيمٍۚ",
       "translation": "O, lanetlenmiş şeytanın sözü değildir."
     },
     {
       "id": 26,
-      "text": "",
+      "text": "فَاَيْنَ تَذْهَبُونَۜ",
       "translation": "Öyleyse nereye gidiyorsunuz?"
     },
     {
       "id": 27,
-      "text": "",
+      "text": "اِنْ هُوَ اِلَّا ذِكْرٌ لِلْعَالَمٖينَۙ",
       "translation": "O herkes için bir öğüttür;"
     },
     {
       "id": 28,
-      "text": "",
+      "text": "لِمَنْ شَٓاءَ مِنْكُمْ اَنْ يَسْتَقٖيمَ",
       "translation": "Özellikle sizden doğru yolda gitmek isteyenler için."
     },
     {
       "id": 29,
-      "text": "",
+      "text": "وَمَا تَشَٓاؤُ۫نَ اِلَّٓا اَنْ يَشَٓاءَ اللّٰهُ رَبُّ الْعَالَمٖينَ",
       "translation": "Fakat alemlerin rabbi Allah dilemedikçe siz (hiçbir şey) dileyemezsiniz!"
     }
   ]

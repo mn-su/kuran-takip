@@ -9,37 +9,37 @@
   "verses": [
     {
       "id": 1,
-      "text": "",
+      "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحٖيمِ",
       "translation": "Rahman ve rahim olan Allah’ın adıyla..."
     },
     {
       "id": 2,
-      "text": "",
+      "text": "اَلْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمٖينَۙ",
       "translation": "Hamd, alemlerin Rabbi olan Allah’a mahsustur."
     },
     {
       "id": 3,
-      "text": "",
+      "text": "اَلرَّحْمٰنِ الرَّحٖيمِۙ",
       "translation": "Rahman ve rahim."
     },
     {
       "id": 4,
-      "text": "",
+      "text": "مَالِكِ يَوْمِ الدّٖينِۜ",
       "translation": "Ödül ve ceza gününün tek hakimi."
     },
     {
       "id": 5,
-      "text": "",
+      "text": "اِيَّاكَ نَعْبُدُ وَاِيَّاكَ نَسْتَعٖينُۜ",
       "translation": "(Rabbimiz!) Ancak sana kulluk eder ve yalnız senden yardım dileriz."
     },
     {
       "id": 6,
-      "text": "",
+      "text": "اِهْدِنَا الصِّرَاطَ الْمُسْتَقٖيمَۙ",
       "translation": "Bizi dosdoğru yola ilet;"
     },
     {
       "id": 7,
-      "text": "",
+      "text": "صِرَاطَ الَّذٖينَ اَنْعَمْتَ عَلَيْهِمْۙ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّٓالّٖينَ",
       "translation": "Nimetine erdirdiklerinin yoluna; gazaba uğramışların yoluna da, dalalete sapmışların yoluna da değil! Amin!"
     }
   ]

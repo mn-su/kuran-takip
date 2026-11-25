@@ -9,152 +9,152 @@
   "verses": [
     {
       "id": 1,
-      "text": "",
+      "text": "وَالْفَجْرِۙ",
       "translation": "Yemin olsun şafak vaktine;"
     },
     {
       "id": 2,
-      "text": "",
+      "text": "وَلَيَالٍ عَشْرٍۙ",
       "translation": "On geceye;"
     },
     {
       "id": 3,
-      "text": "",
+      "text": "وَالشَّفْعِ وَالْوَتْرِۙ",
       "translation": "Çift olana ve tek olana;"
     },
     {
       "id": 4,
-      "text": "",
+      "text": "وَالَّيْلِ اِذَا يَسْرِۚ",
       "translation": "Geçip gitmekte olan geceye."
     },
     {
       "id": 5,
-      "text": "",
+      "text": "هَلْ فٖى ذٰلِكَ قَسَمٌ لِذٖى حِجْرٍۜ",
       "translation": "Aklı olan kimse için bunlar yemine konu olacak kadar önemli değil midir?"
     },
     {
       "id": 6,
-      "text": "",
+      "text": "اَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِعَادٍۙۖ",
       "translation": "Görmedin mi, rabbin ne yaptı Ad kavmine;"
     },
     {
       "id": 7,
-      "text": "",
+      "text": "اِرَمَ ذَاتِ الْعِمَادِۙۖ",
       "translation": "Ülkeler içinde benzeri yaratılmamış olan, sütunlarla dolu İrem’e;"
     },
     {
       "id": 8,
-      "text": "",
+      "text": "اَلَّتٖى لَمْ يُخْلَقْ مِثْلُهَا فِى الْبِلَادِۙۖ",
       "translation": "Ülkeler içinde benzeri yaratılmamış olan, sütunlarla dolu İrem’e;"
     },
     {
       "id": 9,
-      "text": "",
+      "text": "وَثَمُودَ الَّذٖينَ جَابُوا الصَّخْرَ بِالْوَادِۙۖ",
       "translation": "Vadide kayaları oyarak şehir yapan Semud’a;"
     },
     {
       "id": 10,
-      "text": "",
+      "text": "وَفِرْعَوْنَ ذِى الْاَوْتَادِۙۖ",
       "translation": "Kazıklı Firavun’a?"
     },
     {
       "id": 11,
-      "text": "",
+      "text": "اَلَّذٖينَ طَغَوْا فِى الْبِلَادِۙۖ",
       "translation": "İşte bunların hepsi ülkelerinde azgınlık etmişlerdi."
     },
     {
       "id": 12,
-      "text": "",
+      "text": "فَاَكْثَرُوا فٖيهَا الْفَسَادَۙۖ",
       "translation": "Oralarda durmadan fesat çıkardılar."
     },
     {
       "id": 13,
-      "text": "",
+      "text": "فَصَبَّ عَلَيْهِمْ رَبُّكَ سَوْطَ عَذَابٍۙۖ",
       "translation": "Bu yüzden rabbin onların üzerine kırbaç gibi ceza yağdırdı."
     },
     {
       "id": 14,
-      "text": "",
+      "text": "اِنَّ رَبَّكَ لَبِا لْمِرْصَادِۜ",
       "translation": "Çünkü rabbin her şeyi yakından izlemektedir."
     },
     {
       "id": 15,
-      "text": "",
+      "text": "فَاَمَّا الْاِنْسَانُ اِذَا مَا ابْتَلٰيهُ رَبُّهُ فَاَكْرَمَهُ وَنَعَّمَهُ فَيَقُولُ رَبّٖٓى اَكْرَمَنِۜ",
       "translation": "İnsan var ya, rabbi ona imtihan için ikramda bulunduğunda ve onu nimetlere boğduğunda, “Rabbim bana ikram etti” der (mutlu olur)."
     },
     {
       "id": 16,
-      "text": "",
+      "text": "وَاَمَّٓا اِذَا مَا ابْتَلٰيهُ فَقَدَرَ عَلَيْهِ رِزْقَهُ فَيَقُولُ رَبّٖٓى اَهَانَنِۚ",
       "translation": "Onu imtihan edip rızkını daralttığında ise “Rabbim beni önemsemedi” der (mutsuz olur)."
     },
     {
       "id": 17,
-      "text": "",
+      "text": "كَلَّا بَلْ لَا تُكْرِمُونَ الْيَتٖيمَۙ",
       "translation": "Hayır hayır! Doğrusu siz yetime ikram etmiyorsunuz."
     },
     {
       "id": 18,
-      "text": "",
+      "text": "وَلَا تَحَٓاضُّونَ عَلٰى طَعَامِ الْمِسْكٖينِۙ",
       "translation": "Birbirinizi yoksulu yedirmeye teşvik etmiyorsunuz."
     },
     {
       "id": 19,
-      "text": "",
+      "text": "وَتَاْكُلُونَ التُّرَاثَ اَكْلًا لَمًّاۙ",
       "translation": "Mirası hak hukuk demeden yiyorsunuz."
     },
     {
       "id": 20,
-      "text": "",
+      "text": "وَتُحِبُّونَ الْمَالَ حُبًّا جَمًّاۜ",
       "translation": "Malı aşırı derecede seviyorsunuz."
     },
     {
       "id": 21,
-      "text": "",
+      "text": "كَلَّٓا اِذَا دُكَّتِ الْاَرْضُ دَكًّا دَكًّاۙ",
       "translation": "Hayır, bu böyle olmamalı! Yer dağılıp parça parça olduğunda;"
     },
     {
       "id": 22,
-      "text": "",
+      "text": "وَجَٓاءَ رَبُّكَ وَالْمَلَكُ صَفًّا صَفًّاۚ",
       "translation": "Rabbin (emri) gelip melekler de saf saf dizildiğinde;"
     },
     {
       "id": 23,
-      "text": "",
+      "text": "وَجٖٓئَ يَوْمَئِذٍ بِجَهَنَّمَ يَوْمَئِذٍ يَتَذَكَّرُ الْاِنْسَانُ وَاَنّٰى لَهُ الذِّكْرٰىۜ",
       "translation": "O gün cehennem de getirildiğinde, insan işte o gün yaptıklarını birer birer hatırlayacaktır. Fakat bu hatırlamanın ona ne faydası var!"
     },
     {
       "id": 24,
-      "text": "",
+      "text": "يَقُولُ يَا لَيْتَنٖى قَدَّمْتُ لِحَيَاتٖىۚ",
       "translation": "İnsan, “Keşke (ahiret) hayatım için daha önce bir şeyler yapmış olsaydım!” der."
     },
     {
       "id": 25,
-      "text": "",
+      "text": "فَيَوْمَئِذٍ لَا يُعَذِّبُ عَذَابَهُٓ اَحَدٌۙ",
       "translation": "Artık o gün Allah’ın vereceği cezayı kimse veremez."
     },
     {
       "id": 26,
-      "text": "",
+      "text": "وَلَا يُوثِقُ وَثَاقَهُٓ اَحَدٌۜ",
       "translation": "O’nun bağladığı gibi kimse bağlayamaz."
     },
     {
       "id": 27,
-      "text": "",
+      "text": "يَٓا اَيَّتُهَا النَّفْسُ الْمُطْمَئِنَّةُۗ",
       "translation": "Ey imanın huzuruna kavuşmuş insan!"
     },
     {
       "id": 28,
-      "text": "",
+      "text": "اِرْجِعٖٓى اِلٰى رَبِّكِ رَاضِيَةً مَرْضِيَّةًۚ",
       "translation": "Sen O’ndan hoşnut, O da senden hoşnut olarak rabbine dön."
     },
     {
       "id": 29,
-      "text": "",
+      "text": "فَادْخُلٖى فٖى عِبَادٖىۙ",
       "translation": "Böylece has kullarımın arasına sen de katıl."
     },
     {
       "id": 30,
-      "text": "",
+      "text": "وَادْخُل۪ي جَنَّت۪ي",
       "translation": "Cennetime gir!"
     }
   ]
